@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Visit — Plaza Midwood Roastery</title>
+<meta name="description" content="Café hours, menu, address, and parking at Plaza Midwood Roastery, 1418 Central Ave, Charlotte.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html" class="nav__logo">Plaza Midwood<em>Roastery</em><small>Est. 2026</small></a>
+  <ul class="nav__menu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="coffee.html">The Coffee</a></li>
+    <li><a href="visit.html" class="is-active">Visit</a></li>
+    <li><a href="story.html">Origin</a></li>
+    <li><a href="subscribe.html" class="nav__cta">Subscribe</a></li>
+  </ul>
+</nav>
+
+<header class="page-header">
+  <div class="container--narrow">
+    <span class="eyebrow">1418 Central Ave · Charlotte, NC 28205</span>
+    <h1 class="page-header__title" style="margin-top: 18px;">A chair is <em>waiting</em><br>for you.</h1>
+    <p class="page-header__sub">We're on the quiet end of Central Avenue, two doors down from the bookshop. Walk in, look around, sit anywhere you like.</p>
+  </div>
+</header>
+
+<!-- HOURS + ADDRESS -->
+<section>
+  <div class="container">
+    <div class="split">
+      <div class="split__media"><img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?w=900&q=80" alt="Inside the café"></div>
+      <div class="split__body">
+        <span class="eyebrow">The room</span>
+        <h2 class="h-section" style="margin-top: 14px;">Twelve seats,<br>and the <em>long table</em>.</h2>
+        <p>Two espresso machines (a La Marzocco GS3 and a manual Pavoni), four pour-over stations, a small pastry case. The communal table is hurricane-felled cypress, milled in Marshville.</p>
+        <p>There is no wi-fi password. There are books on the shelf you can read. We will remember your name by the third visit, and your order by the fourth.</p>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 44px; padding-top: 32px; border-top: 1px solid rgba(42,24,16,0.14);">
+          <div>
+            <div class="eyebrow eyebrow--muted" style="margin-bottom: 10px;">Hours</div>
+            <div style="font-family: var(--display); font-size: 22px; line-height: 1.4;">Tuesday – Sunday<br><span style="color: var(--oxblood); font-style: italic;">7am – 4pm</span></div>
+            <div style="font-size: 14px; color: var(--muted); margin-top: 8px;">Closed Mondays for roasting.</div>
+          </div>
+          <div>
+            <div class="eyebrow eyebrow--muted" style="margin-bottom: 10px;">Find us</div>
+            <div style="font-family: var(--display); font-size: 22px; line-height: 1.4;">1418 Central Ave<br>Charlotte, NC 28205</div>
+            <div style="font-size: 14px; color: var(--muted); margin-top: 8px;">Street parking on Pecan + the lot behind Common Market.</div>
+          </div>
+        </div>
+
+        <div style="margin-top: 36px;">
+          <a href="tel:+17045550182" class="btn">Call (704) 555-0182</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section style="background: var(--cream-deep);">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section-head__title">The <em>menu,</em><br>in full.</h2>
+      <p class="lead">Coffee, tea, a small pastry case from Cottage Bakery down the street, and a tight food menu we update weekly. Cash and card both fine. Tips go to the team.</p>
+    </div>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 80px;" class="menu-grid">
+      <!-- COFFEE -->
+      <div>
+        <div class="menu-section">
+          <h3 class="menu-section__title">Espresso</h3>
+          <p class="menu-section__lead">Single-origin shots. Ask which today.</p>
+
+          <div class="menu-item">
+            <div>
+              <div class="menu-item__name">Espresso</div>
+              <div class="menu-item__desc">Double, served in ceramic. Sparkling water on the side.</div>
+            </div>
+            <span class="menu-item__price">$4</span>
+          </div>
+          <div class="menu-item">
+            <div>
+              <div class="menu-item__name">Macchiato</div>
+              <div class="menu-item__desc">Two ounces, two dots of milk foam.</div>
+            </div>
+            <span class="menu-item__price">$4.50</span>
+          </div>
+          <div class="menu-item">
+            <div>
+              <div class="menu-item__name">Cortado</div>
+              <div class="menu-item__desc">Glass, equal parts. Our most-ordered.</div>
+            </div>
+            <span class="menu-item__price">$5</span>
+          </div>
+          <div class="menu-item">
+            <div>
+              <div class="menu-item__name">Cappuccino</div>
+              <div class="menu-item__desc">Six ounces, dense foam, no flavors.</div>
+            </div>
+            <span class="menu-item__price">$5.50</span>
+          </div>
+          <div class="menu-item">
+            <div>
+              <div class="menu-item__name">Flat white</div>
+              <div class="menu-item__desc">Eight ounces, microfoam, no latte art arguments.</div>
+            </div>
+            <span class="menu-item__price">$6</span>
+          </div>
+        </div>
+
+        <div class="menu-section">
+          <h3 class="menu-section__title">Brewed</h3>
+          <p class="menu-section__lead">Whichever bean you choose, by the cup.</p>
+
+          <div class="menu-item">
+            <div>
+              <div class="menu-item__name">Pour-over (V60)</div>
+              <div class="menu-item__desc">15g, slow extraction, ten-minute wait.</div>
+            </div>
+            <span class="menu-item__price">$7</span>
+          </div>
+          <div class="menu-item">
+            <div>
+              <div class="menu-item__name">Batch brew</div>
+              <div class="menu-item__desc">Today's coffee, brewed continuously. Always fresh.</div>
+            </div>
+            <span class="menu-item__price">$4</span>
+          </div>
+          <div class="menu-item">
+            <div>
+              <div class="menu-item__name">Cold brew</div>
+              <div class="menu-item__desc">Sumatra Lintong, sixteen-hour steep.</div>
+            </div>
+            <span class="menu-item__price">$5.50</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- NOT COFFEE -->
+      <div>
+        <div class="menu-section">
+          <h3 class="menu-section__title">Not coffee</h3>
+          <p class="menu-section__lead">For when you've had enough, or are bringing a friend.</p>
+
+          <div class="menu-item">
+            <div>
+              <div class="menu-item__name">Loose-leaf tea</div>
+              <div class="menu-item__desc">Genmaicha, hojicha, jasmine pearls, English breakfast.</div>
+            </div>
+            <span class="menu-item__price">$5</span>
+          </div>
+          <div class="menu-item">
+            <div>
+              <div class="menu-item__name">Sparkling water</div>
+              <div class="menu-item__desc">Topo Chico. Lime if you ask.</div>
+            </div>
+            <span class="menu-item__price">$3</span>
+          </div>
+          <div class="menu-item">
+            <div>
+              <div class="menu-item__name">Hot chocolate</div>
+              <div class="menu-item__desc">Single-origin Ecuador 70%, steamed milk, no whipped cream.</div>
+            </div>
+            <span class="menu-item__price">$6</span>
+          </div>
+        </div>
+
+        <div class="menu-section">
+          <h3 class="menu-section__title">From the case</h3>
+          <p class="menu-section__lead">Delivered each morning from Cottage Bakery.</p>
+
+          <div class="menu-item">
+            <div>
+              <div class="menu-item__name">Croissant</div>
+              <div class="menu-item__desc">Plain or almond. Until they're gone.</div>
+            </div>
+            <span class="menu-item__price">$5</span>
+          </div>
+          <div class="menu-item">
+            <div>
+              <div class="menu-item__name">Olive oil cake</div>
+              <div class="menu-item__desc">Lemon zest, sea salt, a slice.</div>
+            </div>
+            <span class="menu-item__price">$6</span>
+          </div>
+          <div class="menu-item">
+            <div>
+              <div class="menu-item__name">Sourdough toast</div>
+              <div class="menu-item__desc">With butter and honey, or with avocado and Maldon.</div>
+            </div>
+            <span class="menu-item__price">$8</span>
+          </div>
+          <div class="menu-item">
+            <div>
+              <div class="menu-item__name">Soft-cooked egg sandwich</div>
+              <div class="menu-item__desc">Until 11am. Gruyère, dijon, chive.</div>
+            </div>
+            <span class="menu-item__price">$10</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PARKING / DETAILS -->
+<section>
+  <div class="container--narrow" style="text-align: center;">
+    <span class="eyebrow">A few details</span>
+    <h2 class="h-section" style="margin: 18px 0 50px;">Before you <em>come.</em></h2>
+
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 50px; text-align: left;" class="detail-grid">
+      <div>
+        <h3 style="font-family: var(--display); font-style: italic; font-size: 22px; margin-bottom: 12px; color: var(--oxblood); font-variation-settings: 'SOFT' 60;">Parking</h3>
+        <p style="font-size: 15px; color: var(--coffee);">Street on Pecan or Thomas. The Common Market lot one block north is free after 7am.</p>
+      </div>
+      <div>
+        <h3 style="font-family: var(--display); font-style: italic; font-size: 22px; margin-bottom: 12px; color: var(--oxblood); font-variation-settings: 'SOFT' 60;">Laptops</h3>
+        <p style="font-size: 15px; color: var(--coffee);">Welcome before 11am and after 2pm. The long table is for sharing.</p>
+      </div>
+      <div>
+        <h3 style="font-family: var(--display); font-style: italic; font-size: 22px; margin-bottom: 12px; color: var(--oxblood); font-variation-settings: 'SOFT' 60;">Dogs</h3>
+        <p style="font-size: 15px; color: var(--coffee);">On the patio, yes. A bowl of water lives by the door.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <h3>Plaza Midwood<br><em>Roastery</em></h3>
+        <p>A small-batch coffee roaster and quiet café in Plaza Midwood, Charlotte. Sourcing, roasting, and serving with care since 2026.</p>
+      </div>
+      <div class="footer__col">
+        <h4>Visit</h4>
+        <address class="footer__address">
+          1418 Central Ave<br>
+          Charlotte, NC 28205<br>
+          Open Tue–Sun · 7am–4pm
+        </address>
+      </div>
+      <div class="footer__col">
+        <h4>The Shop</h4>
+        <ul>
+          <li><a href="coffee.html">The Coffee</a></li>
+          <li><a href="subscribe.html">Subscriptions</a></li>
+          <li><a href="visit.html">Café Menu</a></li>
+          <li><a href="story.html">Our Story</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Elsewhere</h4>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">The Journal</a></li>
+          <li><a href="mailto:hi@plazamidwoodroastery.com">hi@plazamidwoodroastery.com</a></li>
+          <li><a href="tel:+17045550182">(704) 555-0182</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Plaza Midwood Roastery — All coffee, all the time.</span>
+      <span>Roasted in Charlotte · Site by Sprinkle of Ginger</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
